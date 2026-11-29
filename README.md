@@ -2,7 +2,9 @@
 
 PlexonCore is the shared runtime foundation for the PlexonCraft plugin ecosystem. It centralizes cross-cutting infrastructure while keeping gameplay plugins independently versioned, replaceable and testable.
 
-## 2.0.0 scope
+The [2.1.0 release](https://github.com/ZpkDxGames/PlexonCore/releases/tag/v2.1.0) adds API 2.1, including owner-scoped lifecycle cleanup for subscriptions, GUI sessions, and scheduled work. It preserves the API 2.0 surface and the API 1.0 compatibility bridge.
+
+## Shared runtime
 
 PlexonCore 2.0 introduces the Core-first high-frequency runtime described by the ecosystem modularization roadmap while preserving the services introduced in 1.0.
 
@@ -33,8 +35,8 @@ PlexonCore does **not** own ranks, quests, crates, keys, shops, tools, chat, bac
 
 ## Installation
 
-1. Download `PlexonCore-2.0.0.jar` from GitHub Releases.
-2. Back up the existing `plugins/PlexonCore/` data directory when upgrading from 1.0.0.
+1. Download `PlexonCore-2.1.0.jar` and `SHA256SUMS.txt` from the [2.1.0 release](https://github.com/ZpkDxGames/PlexonCore/releases/tag/v2.1.0) and verify the JAR checksum.
+2. Back up the existing `plugins/PlexonCore/` data directory before upgrading.
 3. Replace the old PlexonCore JAR in `plugins/`.
 4. Start the server.
 5. Run `/plexon diagnostics` and `/plexon perf` to inspect runtime health.
@@ -68,7 +70,7 @@ See [`docs/API.md`](docs/API.md) for API 2 event subscriptions, API 1 compatibil
 mvn -B -ntp clean verify
 ```
 
-Stable artifact: `target/PlexonCore-2.0.0.jar`.
+The current build writes `target/PlexonCore-2.1.0.jar`. See the [2.1.0 runtime verification checklist](docs/release/PLEXONCORE_2.1.0_RUNTIME_CERTIFICATION.md) before rolling it out to a live server.
 
 ## Migration
 
